@@ -4,4 +4,3 @@ The purpose of webmotu is to provide a user-friendly web-based service to perfor
 
 Webmotu uses several popular tools including usearch (for clustering and finding OTUs) and Flask (as a web framework). For this reason, the server that wishes to run webmotu will have to have these two tools pre-installed.
 
-Webmotu is very much in its nascent stage, but we hope to deploy it in about a month and a half.
