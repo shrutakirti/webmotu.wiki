@@ -1,0 +1,1 @@
+Webmotu requires two inputs: a fasta file and a clustering percentage
